@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popular Champions | Inside the Rift</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <!-- Header and navigation -->
+    <header class="site-header">
+        <div class="header-content">
+            <a class="site-name" href="index.html">Inside the Rift</a>
+            <span class="site-tagline">A League of Legends fan guide</span>
+        </div>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="worlds.html">Worlds</a></li>
+                <li><a href="esports.html">Esports</a></li>
+                <li><a href="champions.html" class="active" aria-current="page">Champions</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Main page content -->
+    <main id="main">
+        <div class="page-heading">
+            <h1>Popular Champions</h1>
+            <p>Meet eight well-known champions and learn which positions they usually play. These are examples, not a live popularity ranking.</p>
+        </div>
+
+        <!-- Champions -->
+        <section class="champion-grid" aria-label="Champion profiles">
+            <article id="garen" class="champion-card">
+                <img src="images/garen.jpg" alt="Garen" width="760" height="448">
+                <div class="champion-info"><p class="champion-role">Top · Fighter</p><h2>Garen</h2><p>A durable sword fighter with a straightforward set of abilities. A good champion for learning how top lane works.</p><a href="https://www.leagueoflegends.com/en-us/champions/garen/">Garen's abilities</a></div>
+            </article>
+            <article id="lee-sin" class="champion-card">
+                <img src="images/leesin.jpg" alt="Lee Sin" width="760" height="448">
+                <div class="champion-info"><p class="champion-role">Jungle · Fighter</p><h2>Lee Sin</h2><p>A mobile jungler who can move quickly between fights and make flashy plays by combining his abilities.</p><a href="https://www.leagueoflegends.com/en-us/champions/leesin/">Lee Sin's abilities</a></div>
+            </article>
+            <article id="ahri" class="champion-card">
+                <img src="images/ahri.jpg" alt="Ahri" width="760" height="448">
+                <div class="champion-info"><p class="champion-role">Mid · Mage</p><h2>Ahri</h2><p>A foxlike mage with ranged spells, a charm ability and several dashes to help her move into or out of fights.</p><a href="https://www.leagueoflegends.com/en-us/champions/ahri/">Ahri's abilities</a></div>
+            </article>
+            <article id="yasuo" class="champion-card">
+                <img src="images/yasuo.jpg" alt="Yasuo" width="760" height="448">
+                <div class="champion-info"><p class="champion-role">Mid · Fighter</p><h2>Yasuo</h2><p>A swordsman who uses the wind, dashes and well-timed attacks. He rewards players who practice his combos.</p><a href="https://www.leagueoflegends.com/en-us/champions/yasuo/">Yasuo's abilities</a></div>
+            </article>
+            <article id="jinx" class="champion-card">
+                <img src="images/jinx.jpg" alt="Jinx" width="760" height="448">
+                <div class="champion-info"><p class="champion-role">Bot · Marksman</p><h2>Jinx</h2><p>A ranged damage dealer who switches between a minigun and rocket launcher. She becomes dangerous in later teamfights.</p><a href="https://www.leagueoflegends.com/en-us/champions/jinx/">Jinx's abilities</a></div>
+            </article>
+            <article id="ashe" class="champion-card">
+                <img src="images/ashe.jpg" alt="Ashe" width="760" height="448">
+                <div class="champion-info"><p class="champion-role">Bot · Marksman</p><h2>Ashe</h2><p>A frost archer known for slowing targets and starting fights with a long-range arrow. Her attacks help teach positioning.</p><a href="https://www.leagueoflegends.com/en-us/champions/ashe/">Ashe's abilities</a></div>
+            </article>
+            <article id="lux" class="champion-card">
+                <img src="images/lux.jpg" alt="Lux" width="760" height="448">
+                <div class="champion-info"><p class="champion-role">Mid or Support · Mage</p><h2>Lux</h2><p>A ranged mage with light-based spells that can shield teammates, trap opponents and deal damage from far away.</p><a href="https://www.leagueoflegends.com/en-us/champions/lux/">Lux's abilities</a></div>
+            </article>
+            <article id="thresh" class="champion-card">
+                <img src="images/thresh.jpg" alt="Thresh" width="760" height="448">
+                <div class="champion-info"><p class="champion-role">Support · Catcher</p><h2>Thresh</h2><p>A support champion who can hook enemies and help allies escape dangerous situations with his lantern.</p><a href="https://www.leagueoflegends.com/en-us/champions/thresh/">Thresh's abilities</a></div>
+            </article>
+        </section>
+        <p class="image-credit">Champion artwork: Riot Games, <a href="https://developer.riotgames.com/docs/lol">Data Dragon</a>. <a href="https://www.leagueoflegends.com/en-us/champions/">View all champions</a>.</p>
+
+        <!-- Champion select -->
+        <section class="finder" aria-labelledby="finder-title">
+            <h2 id="finder-title">Not sure who to try?</h2>
+            <p>Choose a position to find a champion from the list above.</p>
+            <form id="champion-form" action="champions.html" method="get">
+                <fieldset class="role-options">
+                    <legend>Which role interests you?</legend>
+                    <!-- A role must be selected before submitting the form -->
+                    <input type="radio" id="role-top" name="role" value="top" required>
+                    <label for="role-top">Top</label>
+
+                    <input type="radio" id="role-jungle" name="role" value="jungle" required>
+                    <label for="role-jungle">Jungle</label>
+
+                    <input type="radio" id="role-mid" name="role" value="mid" required>
+                    <label for="role-mid">Mid</label>
+
+                    <input type="radio" id="role-bot" name="role" value="bot" required>
+                    <label for="role-bot">Bot</label>
+
+                    <input type="radio" id="role-support" name="role" value="support" required>
+                    <label for="role-support">Support</label>
+
+                    <div class="finder-buttons">
+                        <button class="default-choice" type="submit">Find a champion</button>
+                        <button class="role-choice top-choice" type="submit" formaction="champions.html#garen">View Garen</button>
+                        <button class="role-choice jungle-choice" type="submit" formaction="champions.html#lee-sin">View Lee Sin</button>
+                        <button class="role-choice mid-choice" type="submit" formaction="champions.html#ahri">View Ahri</button>
+                        <button class="role-choice bot-choice" type="submit" formaction="champions.html#ashe">View Ashe</button>
+                        <button class="role-choice support-choice" type="submit" formaction="champions.html#lux">View Lux</button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <!-- Footer and official site links -->
+    <footer>
+        <div class="footer-content">
+            <p><strong>Inside the Rift</strong> &nbsp;|&nbsp; Unofficial fan guide</p>
+            <p><a href="https://www.leagueoflegends.com/en-us/">Official League of Legends site</a> <span aria-hidden="true">·</span> <a href="https://lolesports.com/en-US/">LoL Esports</a></p>
+        </div>
+    </footer>
+</body>
+</html>

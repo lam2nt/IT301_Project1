@@ -1,0 +1,513 @@
+/* General page styles */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: 160px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #222;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+h1 {
+    font-size: 30px;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 24px;
+    color: #004466;
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 19px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+a {
+    color: #006699;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption, .image-credit {
+    font-size: 13px;
+    color: #444;
+    margin-top: 8px;
+}
+
+/* Skip navigation link */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 20px;
+    background-color: white;
+    padding: 10px;
+    z-index: 20;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* Header and navigation */
+.site-header {
+    background-color: #004466;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.site-name {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.site-tagline {
+    display: block;
+    font-size: 15px;
+}
+
+nav ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 15px 0 0;
+}
+
+nav a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    background-color: #006699;
+    padding: 8px 15px;
+    border-radius: 4px;
+}
+
+nav a:hover, nav a.active {
+    background-color: lightblue;
+    color: #004466;
+}
+
+/* Main content area on each page */
+main {
+    background-color: #f0f0f0;
+    max-width: 1050px;
+    padding: 20px;
+    margin: 0 auto 20px;
+}
+
+.page-heading {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #aaa;
+}
+
+/* Home page */
+.home-hero {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.hero-text, .hero-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.button, button {
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: white;
+    background-color: #006699;
+    padding: 8px 12px;
+    border: 1px solid #004466;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover, button:hover {
+    background-color: #004466;
+}
+
+.content-section {
+    margin-top: 25px;
+}
+
+/* Boxes for the five roles */
+.role-overview {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.role-overview div {
+    background-color: lightblue;
+    padding: 10px;
+    border: 1px solid #aaa;
+}
+
+.role-overview p {
+    margin-bottom: 0;
+}
+
+/* Two column grid used on a few pages */
+.home-grid, .reason-grid, .team-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.home-card, .reason-grid article, .team-grid article {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+
+/* History page timeline */
+.history-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.timeline {
+    border-left: 3px solid #006699;
+    list-style: none;
+    padding-left: 15px;
+    margin-left: 6px;
+}
+
+.timeline li {
+    position: relative;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Place a dot on the timeline next to each year */
+.timeline li::before {
+    content: "";
+    background-color: #006699;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    position: absolute;
+    top: 6px;
+    left: -22px;
+}
+
+.year {
+    font-weight: bold;
+    color: #004466;
+    min-width: 50px;
+}
+
+.history-sidebar figure {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.stat-panel {
+    background-color: lightblue;
+    border: 1px solid #aaa;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.stat-number {
+    font-weight: bold;
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.reason-grid, .team-grid {
+    margin-bottom: 15px;
+}
+
+/* Worlds page */
+.worlds-banner {
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.stage-grid {
+    display: flex;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.stage-grid article {
+    flex: 1;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid #ccc;
+}
+
+.worlds-story {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.worlds-story figure, .worlds-story > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.watch-list li {
+    margin-bottom: 5px;
+}
+
+/* Esports league boxes */
+.league-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.league-row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    background-color: white;
+    border: 1px solid #ccc;
+}
+
+.league-name {
+    background-color: lightblue;
+    padding: 15px;
+    color: #004466;
+}
+
+.league-row > div:last-child {
+    padding: 15px;
+}
+
+.team-region, .champion-role {
+    font-weight: bold;
+    color: #004466;
+}
+
+/* Champion grid */
+.champion-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.champion-card {
+    background-color: white;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.champion-card img {
+    aspect-ratio: 760 / 448;
+    object-fit: cover;
+}
+
+.champion-info {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.champion-info h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.champion-info a {
+    margin-top: auto;
+}
+
+/* Form for finding a champion by role */
+.finder {
+    background-color: lightblue;
+    border: 1px solid #aaa;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.role-options {
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px;
+    align-items: center;
+}
+
+.role-options legend {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.role-options input {
+    margin: 0;
+}
+
+.finder-buttons {
+    grid-column: 1 / 3;
+    margin-top: 10px;
+}
+
+/* Hide the other buttons until the user picks a role */
+.role-choice {
+    display: none;
+}
+
+.role-options input:checked ~ .finder-buttons .default-choice {
+    display: none;
+}
+
+/* Display the button that matches the selected radio button */
+#role-top:checked ~ .finder-buttons .top-choice,
+#role-jungle:checked ~ .finder-buttons .jungle-choice,
+#role-mid:checked ~ .finder-buttons .mid-choice,
+#role-bot:checked ~ .finder-buttons .bot-choice,
+#role-support:checked ~ .finder-buttons .support-choice {
+    display: inline-block;
+}
+
+/* Show which champion the form links to */
+.champion-card:target {
+    outline: 3px solid #006699;
+}
+
+/* Footer */
+footer {
+    background-color: #ccc;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-content {
+    max-width: 1050px;
+    margin: auto;
+    font-size: 14px;
+}
+
+.footer-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 800px) {
+    html {
+        scroll-padding-top: 15px;
+    }
+
+    body {
+        padding: 10px;
+    }
+
+    .site-header {
+        position: static;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .home-hero, .worlds-story {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-image, .worlds-banner {
+        max-width: 600px;
+        margin: auto;
+    }
+
+    .history-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .role-overview, .champion-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 525px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav li {
+        flex-grow: 1;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .home-grid, .reason-grid, .team-grid,
+    .champion-grid, .league-row {
+        grid-template-columns: 1fr;
+    }
+
+    .stage-grid {
+        flex-direction: column;
+    }
+
+    .timeline li {
+        display: block;
+    }
+
+    .year {
+        display: block;
+        margin-bottom: 5px;
+    }
+}
